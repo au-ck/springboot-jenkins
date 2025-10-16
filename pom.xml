@@ -12,6 +12,7 @@
 	<artifactId>jenkins-springboot</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>jenkins-springboot</name>
+	<packaging>war</packaging>
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -56,6 +57,7 @@
 	</dependencies>
 
 	<build>
+	<finalName>jnprac</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
